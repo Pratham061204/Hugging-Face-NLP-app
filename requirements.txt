@@ -1,0 +1,8 @@
+
+gradio>=4.44.0
+transformers>=4.44.0
+torch>=2.2.0
+sentencepiece>=0.1.99
+sacremoses>=0.0.53
+accelerate>=0.33.0
+safetensors>=0.4.2
