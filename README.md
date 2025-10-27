@@ -12,5 +12,5 @@ An all‑in‑one **Translation** + **Summarization** app:
 2. **Upload these three files**: `app.py`, `requirements.txt`, `languages.json`.  
 3. **Commit** → The Space will build and start. No secrets needed.
 
-##Deployment Status
+## Deployment Status
 https://huggingface.co/spaces/Pratham06/LLMProject
